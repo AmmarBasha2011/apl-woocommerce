@@ -1,20 +1,20 @@
 {
-  "name": "woocommerce",
-  "package": "WooCommerce",
-  "version": "1.0.0",
-  "title": "مكتبة woocommerce — مكتبة woocommerce للغة APL للغة APL",
-  "description": "مكتبة woocommerce للغة APL. كلمات عربية للغة APL تلف حزمة woocommerce.",
-  "entry": "woocommerce_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "WooCommerce"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "woocommerce"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-woocommerce"
+ "name": "woocommerce",
+ "package": "WooCommerce",
+ "version": "1.0.0",
+ "title": "مكتبة woocommerce للغة APL",
+ "description": "مكتبة woocommerce للغة APL. كلمات عربية للغة APL تلف حزمة woocommerce.",
+ "entry": "woocommerce_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "WooCommerce"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "woocommerce"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-woocommerce"
 }
