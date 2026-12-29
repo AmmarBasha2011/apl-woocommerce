@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة woocommerce للغة APL
 
 مكتبة woocommerce للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `woocommerce`.
